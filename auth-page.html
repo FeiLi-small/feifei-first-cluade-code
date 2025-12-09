@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calib AI - 客服 AI Agent 平台 | 註冊/登入</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind 自訂設定 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // AI 科技感藍紫色系
+                        primary: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            200: '#ddd6fe',
+                            300: '#c4b5fd',
+                            400: '#a78bfa',
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                            700: '#6d28d9',
+                            800: '#5b21b6',
+                            900: '#4c1d95',
+                        },
+                    },
+                    fontFamily: {
+                        // 標題字體建議：Inter / 思源黑體風格
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* 淡淡漸層背景 */
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-size: 200% 200%;
+        }
+
+        /* 品牌區漸層背景 */
+        .brand-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        /* Input focus 樣式 */
+        input:focus, select:focus {
+            outline: none;
+            border-color: #8b5cf6;
+            ring: 2px;
+            ring-color: rgba(139, 92, 246, 0.2);
+        }
+
+        /* 平滑過渡 */
+        * {
+            transition: all 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50">
+
+    <!-- 主容器 -->
+    <div class="min-h-screen flex flex-col lg:flex-row">
+
+        <!-- ========== 左側：品牌與行銷區 ========== -->
+        <div class="brand-gradient lg:w-1/2 xl:w-2/5 text-white p-8 lg:p-12 flex flex-col justify-between relative overflow-hidden">
+
+            <!-- 右上角：返回官網按鈕 (桌機版顯示在此) -->
+            <div class="hidden lg:flex justify-end mb-4">
+                <a href="#" class="px-4 py-2 border-2 border-white/30 hover:border-white/60 rounded-lg text-sm font-medium hover:bg-white/10 backdrop-blur-sm">
+                    返回官網
+                </a>
+            </div>
+
+            <!-- Logo 與品牌區 -->
+            <div class="flex-grow flex flex-col justify-center max-w-lg mx-auto lg:mx-0">
+
+                <!-- Logo -->
+                <div class="mb-8 lg:mb-12">
+                    <div class="flex items-center space-x-3">
+                        <!-- Logo Placeholder (可替換成實際 SVG/圖片) -->
+                        <div class="w-10 h-10 bg-white/20 backdrop-blur-md rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-2xl font-bold">Calib AI</span>
+                    </div>
+                </div>
+
+                <!-- 主標題 -->
+                <h1 class="text-3xl lg:text-4xl xl:text-5xl font-bold mb-4 lg:mb-6 leading-tight">
+                    建立你的客服<br class="hidden sm:inline">AI Agent 平台
+                </h1>
+
+                <!-- 副標題 -->
+                <p class="text-lg lg:text-xl text-white/90 mb-8 lg:mb-12 leading-relaxed">
+                    快速打造、部署與管理客服 AI Agent<br>
+                    降低人力成本、提升回覆品質
+                </p>
+
+                <!-- 三個優勢 Bullet Points -->
+                <div class="space-y-4 lg:space-y-5 mb-12 lg:mb-16">
+                    <div class="flex items-start space-x-3">
+                        <svg class="w-6 h-6 text-green-300 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-base lg:text-lg">5 分鐘啟動專屬客服 AI</span>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <svg class="w-6 h-6 text-green-300 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-base lg:text-lg">支援多語系、多通路整合</span>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <svg class="w-6 h-6 text-green-300 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-base lg:text-lg">可視化訓練與測試流程</span>
+                    </div>
+                </div>
+
+                <!-- 社會證明 -->
+                <div class="pt-8 border-t border-white/20">
+                    <p class="text-sm text-white/70 mb-4">已被 200+ 客服團隊使用</p>
+                    <!-- 假 Logo 列 (灰色方塊代表) -->
+                    <div class="flex items-center space-x-4 lg:space-x-6">
+                        <div class="w-16 h-8 bg-white/20 backdrop-blur-sm rounded"></div>
+                        <div class="w-20 h-8 bg-white/20 backdrop-blur-sm rounded"></div>
+                        <div class="w-16 h-8 bg-white/20 backdrop-blur-sm rounded"></div>
+                        <div class="w-18 h-8 bg-white/20 backdrop-blur-sm rounded hidden sm:block"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 裝飾性背景元素 -->
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+            <div class="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -ml-32 -mb-32"></div>
+
+        </div>
+
+
+        <!-- ========== 右側：登入/註冊表單區 ========== -->
+        <div class="lg:w-1/2 xl:w-3/5 bg-gray-50 flex flex-col">
+
+            <!-- 右上角：返回官網按鈕 (手機版顯示在此) -->
+            <div class="lg:hidden flex justify-end p-6">
+                <a href="#" class="px-4 py-2 border-2 border-gray-300 hover:border-primary-500 rounded-lg text-sm font-medium text-gray-700 hover:text-primary-600">
+                    返回官網
+                </a>
+            </div>
+
+            <!-- 表單卡片容器 -->
+            <div class="flex-grow flex items-center justify-center p-6 sm:p-8 lg:p-12">
+
+                <!-- 白色卡片 -->
+                <div class="w-full max-w-md bg-white rounded-2xl shadow-xl p-8 sm:p-10">
+
+                    <!-- Tab 切換 -->
+                    <div class="flex border-b border-gray-200 mb-8">
+                        <button
+                            id="signupTab"
+                            class="tab-button flex-1 pb-4 text-center font-semibold border-b-2 border-primary-600 text-primary-600"
+                            onclick="switchTab('signup')">
+                            建立帳號
+                        </button>
+                        <button
+                            id="loginTab"
+                            class="tab-button flex-1 pb-4 text-center font-semibold border-b-2 border-transparent text-gray-500 hover:text-gray-700"
+                            onclick="switchTab('login')">
+                            登入
+                        </button>
+                    </div>
+
+
+                    <!-- ========== 註冊表單 ========== -->
+                    <form id="signupForm" class="space-y-5">
+
+                        <!-- 公司名稱 -->
+                        <div>
+                            <label for="company" class="block text-sm font-medium text-gray-700 mb-2">
+                                公司名稱 <span class="text-red-500">*</span>
+                            </label>
+                            <input
+                                type="text"
+                                id="company"
+                                name="company"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                                placeholder="請輸入公司名稱">
+                        </div>
+
+                        <!-- 姓名 -->
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">
+                                姓名 / Name <span class="text-red-500">*</span>
+                            </label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                                placeholder="請輸入您的姓名">
+                        </div>
+
+                        <!-- 工作 Email -->
+                        <div>
+                            <label for="signup-email" class="block text-sm font-medium text-gray-700 mb-2">
+                                工作 Email <span class="text-red-500">*</span>
+                            </label>
+                            <input
+                                type="email"
+                                id="signup-email"
+                                name="email"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                                placeholder="your.email@company.com">
+                        </div>
+
+                        <!-- 密碼 -->
+                        <div>
+                            <label for="signup-password" class="block text-sm font-medium text-gray-700 mb-2">
+                                密碼 <span class="text-red-500">*</span>
+                            </label>
+                            <input
+                                type="password"
+                                id="signup-password"
+                                name="password"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                                placeholder="至少 8 碼，包含英數">
+                            <p class="mt-2 text-xs text-gray-500">至少 8 碼，包含英文與數字</p>
+                        </div>
+
+                        <!-- 公司規模 -->
+                        <div>
+                            <label for="company-size" class="block text-sm font-medium text-gray-700 mb-2">
+                                公司規模
+                            </label>
+                            <select
+                                id="company-size"
+                                name="company-size"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 bg-white">
+                                <option value="">請選擇</option>
+                                <option value="1-10">1–10 人</option>
+                                <option value="11-50">11–50 人</option>
+                                <option value="51-200">51–200 人</option>
+                                <option value="200+">200+ 人</option>
+                            </select>
+                        </div>
+
+                        <!-- 服務條款勾選 -->
+                        <div class="flex items-start space-x-2">
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                name="terms"
+                                required
+                                class="w-4 h-4 mt-1 text-primary-600 border-gray-300 rounded focus:ring-primary-500">
+                            <label for="terms" class="text-sm text-gray-600">
+                                我同意 <a href="#" class="text-primary-600 hover:text-primary-700 underline">服務條款</a> 與 <a href="#" class="text-primary-600 hover:text-primary-700 underline">隱私權政策</a>
+                            </label>
+                        </div>
+
+                        <!-- 主要 CTA 按鈕 -->
+                        <button
+                            type="submit"
+                            class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-4 rounded-lg shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                            開始建立 AI Agent
+                        </button>
+
+                        <!-- 分隔線 -->
+                        <div class="relative my-6">
+                            <div class="absolute inset-0 flex items-center">
+                                <div class="w-full border-t border-gray-300"></div>
+                            </div>
+                            <div class="relative flex justify-center text-sm">
+                                <span class="px-2 bg-white text-gray-500">或</span>
+                            </div>
+                        </div>
+
+                        <!-- 第三方登入 -->
+                        <button
+                            type="button"
+                            class="w-full flex items-center justify-center space-x-2 bg-white border-2 border-gray-300 hover:border-gray-400 text-gray-700 font-medium py-3 px-4 rounded-lg hover:bg-gray-50">
+                            <!-- Google Icon Placeholder -->
+                            <svg class="w-5 h-5" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                            </svg>
+                            <span>以 Google 帳號繼續</span>
+                        </button>
+
+                        <!-- 次要 CTA：切換到登入 -->
+                        <div class="text-center mt-6">
+                            <button
+                                type="button"
+                                onclick="switchTab('login')"
+                                class="text-sm text-gray-600 hover:text-primary-600">
+                                已有帳號？<span class="font-semibold">立即登入</span>
+                            </button>
+                        </div>
+
+                    </form>
+
+
+                    <!-- ========== 登入表單 ========== -->
+                    <form id="loginForm" class="space-y-5 hidden">
+
+                        <!-- 工作 Email -->
+                        <div>
+                            <label for="login-email" class="block text-sm font-medium text-gray-700 mb-2">
+                                工作 Email <span class="text-red-500">*</span>
+                            </label>
+                            <input
+                                type="email"
+                                id="login-email"
+                                name="email"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                                placeholder="your.email@company.com">
+                        </div>
+
+                        <!-- 密碼 -->
+                        <div>
+                            <label for="login-password" class="block text-sm font-medium text-gray-700 mb-2">
+                                密碼 <span class="text-red-500">*</span>
+                            </label>
+                            <input
+                                type="password"
+                                id="login-password"
+                                name="password"
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                                placeholder="請輸入密碼">
+                        </div>
+
+                        <!-- 記住我 & 忘記密碼 -->
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <input
+                                    type="checkbox"
+                                    id="remember"
+                                    name="remember"
+                                    class="w-4 h-4 text-primary-600 border-gray-300 rounded focus:ring-primary-500">
+                                <label for="remember" class="text-sm text-gray-600">
+                                    記住我
+                                </label>
+                            </div>
+                            <a href="#" class="text-sm text-primary-600 hover:text-primary-700 font-medium">
+                                忘記密碼？
+                            </a>
+                        </div>
+
+                        <!-- 主要 CTA 按鈕 -->
+                        <button
+                            type="submit"
+                            class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-4 rounded-lg shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                            登入
+                        </button>
+
+                        <!-- 分隔線 -->
+                        <div class="relative my-6">
+                            <div class="absolute inset-0 flex items-center">
+                                <div class="w-full border-t border-gray-300"></div>
+                            </div>
+                            <div class="relative flex justify-center text-sm">
+                                <span class="px-2 bg-white text-gray-500">或</span>
+                            </div>
+                        </div>
+
+                        <!-- 第三方登入 -->
+                        <button
+                            type="button"
+                            class="w-full flex items-center justify-center space-x-2 bg-white border-2 border-gray-300 hover:border-gray-400 text-gray-700 font-medium py-3 px-4 rounded-lg hover:bg-gray-50">
+                            <!-- Google Icon -->
+                            <svg class="w-5 h-5" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                            </svg>
+                            <span>以 Google 帳號繼續</span>
+                        </button>
+
+                        <!-- 次要 CTA：切換到註冊 -->
+                        <div class="text-center mt-6">
+                            <button
+                                type="button"
+                                onclick="switchTab('signup')"
+                                class="text-sm text-gray-600 hover:text-primary-600">
+                                還沒有帳號？<span class="font-semibold">建立帳號</span>
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========== Footer ========== -->
+            <footer class="py-6 px-6 sm:px-8 lg:px-12 border-t border-gray-200 bg-white">
+                <div class="max-w-md mx-auto">
+                    <!-- 連結 -->
+                    <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-4 text-sm">
+                        <a href="#" class="text-gray-600 hover:text-primary-600">服務條款</a>
+                        <a href="#" class="text-gray-600 hover:text-primary-600">隱私權政策</a>
+                        <a href="#" class="text-gray-600 hover:text-primary-600">聯絡我們</a>
+                    </div>
+                    <!-- 版權 -->
+                    <p class="text-center text-xs text-gray-500">
+                        © 2025 Calib AI. All rights reserved.
+                    </p>
+                </div>
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========== JavaScript：Tab 切換功能 ========== -->
+    <script>
+        function switchTab(tab) {
+            const signupForm = document.getElementById('signupForm');
+            const loginForm = document.getElementById('loginForm');
+            const signupTab = document.getElementById('signupTab');
+            const loginTab = document.getElementById('loginTab');
+
+            if (tab === 'signup') {
+                // 顯示註冊表單
+                signupForm.classList.remove('hidden');
+                loginForm.classList.add('hidden');
+
+                // 更新 Tab 樣式
+                signupTab.classList.remove('text-gray-500', 'border-transparent');
+                signupTab.classList.add('text-primary-600', 'border-primary-600');
+
+                loginTab.classList.remove('text-primary-600', 'border-primary-600');
+                loginTab.classList.add('text-gray-500', 'border-transparent');
+            } else {
+                // 顯示登入表單
+                loginForm.classList.remove('hidden');
+                signupForm.classList.add('hidden');
+
+                // 更新 Tab 樣式
+                loginTab.classList.remove('text-gray-500', 'border-transparent');
+                loginTab.classList.add('text-primary-600', 'border-primary-600');
+
+                signupTab.classList.remove('text-primary-600', 'border-primary-600');
+                signupTab.classList.add('text-gray-500', 'border-transparent');
+            }
+        }
+
+        // 防止表單實際提交（因為這是純前端範例）
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('註冊表單已提交！（此為示範，請接上實際 API）');
+        });
+
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('登入表單已提交！（此為示範,請接上實際 API）');
+        });
+    </script>
+
+</body>
+</html>
